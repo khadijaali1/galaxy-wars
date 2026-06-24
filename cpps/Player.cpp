@@ -1,4 +1,4 @@
-#include "Player.h"
+#include "../headers/Player.h"
 
 Upgrade::Upgrade() : upgradeType(0), resourceCost(0), ready(false) {}
 Upgrade::Upgrade(int type, int cost) : upgradeType(type), resourceCost(cost), ready(false) {}

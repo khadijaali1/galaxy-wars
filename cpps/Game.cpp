@@ -1,4 +1,4 @@
-#include "Game.h"
+#include "../headers/Game.h"
 
 // STATIC MEMBER INITIALIZATION
 Game* Game::instance = nullptr;

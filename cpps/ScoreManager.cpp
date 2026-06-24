@@ -1,4 +1,4 @@
-#include "ScoreManager.h"
+#include "../headers/ScoreManager.h"
 
 // Default constructor
 ScoreEntry::ScoreEntry()

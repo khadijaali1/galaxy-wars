@@ -1,4 +1,4 @@
-#include "Enemies.h"
+#include "../headers/Enemies.h"
 
 Enemy::Enemy() { speed = 2.0f; hp = 1; }
 void Enemy::setSpeed(float s) { speed = s; }
